@@ -34,7 +34,7 @@ export default function App(){
         <span key={total} className="numero">{total}</span>
       ) : (
         <>
-          <h1>CONTAGEM PARA 2027</h1>
+          <h1>CONTAGEM  PARA 2027</h1>
           <p>{agora.toLocaleTimeString()}</p>
           <p>Faltam {horas}h {minutos}min {segundos}s</p>
         </>
