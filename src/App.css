@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap");
+
+main {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+  background: linear-gradient(#0d1b3d, #35145c);
+  color: #fff6d6;
+  text-align: center;
+  font-family: "Fredoka", system-ui, sans-serif;
+}
+
+h1 {
+  margin: 0;
+  font-family: inherit;
+  font-size: clamp(2rem, 7vw, 5rem);
+  color: #ffd54a;
+  text-shadow: 0 0 20px #ff9d00;
+}
+
+p {
+  margin: 0;
+  font-size: clamp(1.5rem, 5vw, 3.5rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.numero {
+  font-size: 60vmin;
+  font-weight: 700;
+  line-height: 1;
+  color: #ffd54a;
+  text-shadow: 0 0 40px #ff9d00;
+  animation: pulsar 1s ease-out;
+}
+
+@keyframes pulsar {
+  from { transform: scale(1.4); opacity: 0.3; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  object-fit: cover;
+  background: #000;
+}
+
+.feliz {
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 0 10px #000, 0 0 25px #ff9d00;
+}
