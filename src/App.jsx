@@ -28,7 +28,7 @@ export default function App(){
       {chegou ? (
         <>
           <video src="/anonovo.mp4" autoPlay playsInline loop />
-          <h1 className="feliz">FELIZ 2027! 🎆</h1>
+          <h1 className="feliz">FELIZ 2027! </h1>
         </>
       ) : contagemFinal ? (
         <span key={total} className="numero">{total}</span>
